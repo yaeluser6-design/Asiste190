@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asiste190 | Prototipo Biométrico</title>
+    <!-- Recursos externos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Estilos separados (CSS) -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="apple-gradient min-h-screen">
+
+    <nav class="border-b border-white/5 py-4 px-6 sm:px-10 flex justify-between items-center bg-black/40 backdrop-blur-xl sticky top-0 z-50">
+        <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+            <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                <i data-lucide="scan-face" class="text-white w-5 h-5"></i>
+            </div>
+            <span class="font-bold tracking-tight text-lg sm:text-xl">Asiste190</span>
+        </div>
+        
+        <div class="hidden md:flex gap-8 text-[12px] font-semibold text-gray-400 uppercase tracking-widest">
+            <a href="#problema" class="hover:text-white transition-colors">Problema</a>
+            <a href="#solucion" class="hover:text-white transition-colors">Tecnología</a>
+            <a href="#contacto" class="hover:text-white transition-colors">Contacto</a>
+        </div>
+
+        <button onclick="abrirEscaneo()" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-full text-[11px] font-black tracking-tighter transition-all">
+            PROBAR AHORA
+        </button>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-5">
+        
+        <section class="pt-16 pb-20 sm:pt-32 sm:pb-40 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[11px] font-medium mb-6">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                PLATAFORMA OFICIAL CBTis 190
+            </div>
+            <h1 class="hero-title font-extrabold mb-8 tracking-tighter bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">
+                Seguridad Total. <br> Sin Listas.
+            </h1>
+            <p class="text-gray-400 text-base sm:text-xl max-w-2xl mx-auto mb-12 font-light">
+                Modernizamos el control de asistencia mediante reconocimiento facial para garantizar la identidad y permanencia estudiantil.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="abrirEscaneo()" class="bg-white text-black px-10 py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:scale-105 transition-transform">
+                    <i data-lucide="cpu" class="w-4 h-4 text-blue-600"></i> Iniciar Prototipo
+                </button>
+                <button onclick="document.getElementById('solucion').scrollIntoView()" class="bg-slate-900 border border-white/10 px-10 py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-slate-800 transition-all">
+                    Ver Características
+                </button>
+            </div>
+        </section>
+
+        <section id="problema" class="grid lg:grid-cols-2 gap-10 mb-32 items-center scroll-mt-24">
+            <div class="space-y-6">
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight italic">El problema de lo manual.</h2>
+                <p class="text-gray-400 leading-relaxed">
+                    Las listas de asistencia tradicionales dependen de procesos susceptibles a errores humanos y suplantación de identidad, generando incertidumbre en los padres de familia.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex gap-4 p-4 glass-card rounded-2xl">
+                        <i data-lucide="alert-circle" class="text-red-500 w-6 h-6"></i>
+                        <p class="text-sm">Discrepancias en registros institucionales.</p>
+                    </div>
+                    <div class="flex gap-4 p-4 glass-card rounded-2xl">
+                        <i data-lucide="user-x" class="text-amber-500 w-6 h-6"></i>
+                        <p class="text-sm">Falta de modernización en procesos de seguridad.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-blue-600/5 border border-blue-500/20 p-8 rounded-[2.5rem] text-center">
+                <i data-lucide="fingerprint" class="w-16 h-16 mx-auto text-blue-500 mb-6 opacity-50"></i>
+                <h3 class="text-xl font-bold mb-2 text-blue-400">Asiste190 Soluciona</h3>
+                <p class="text-sm text-gray-500">Automatización total de identidad y horario de ingreso.</p>
+            </div>
+        </section>
+
+        <section id="solucion" class="mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glass-card p-8 rounded-2xl border-blue-500/20">
+                    <i data-lucide="scan" class="w-8 h-8 text-blue-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3 italic">Biometría</h3>
+                    <p class="text-gray-400 text-sm">Análisis facial automatizado para una verificación de identidad infalible.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl">
+                    <i data-lucide="database" class="w-8 h-8 text-blue-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3 italic">Base de Datos</h3>
+                    <p class="text-gray-400 text-sm">Almacenamiento seguro con acceso restringido para personal y tutores.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl">
+                    <i data-lucide="smartphone" class="w-8 h-8 text-blue-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3 italic">Notificaciones</h3>
+                    <p class="text-gray-400 text-sm">Control real de la presencia física de los alumnos durante el horario escolar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="mb-20">
+            <div class="bg-gradient-to-tr from-blue-700 to-blue-400 rounded-[2.5rem] p-10 sm:p-20 text-center shadow-2xl shadow-blue-500/20">
+                <h2 class="text-3xl sm:text-5xl font-bold mb-8 tracking-tighter italic">¿Deseas implementar Asiste190?</h2>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="asiste190.appcontacto@gmail.com" class="bg-white text-black px-10 py-4 rounded-full text-xs font-black tracking-widest uppercase hover:bg-gray-200 transition-colors">
+                        Contactar Equipo
+                    </a>
+                    <button onclick="abrirEscaneo()" class="bg-black/20 backdrop-blur-md border border-white/20 text-white px-10 py-4 rounded-full text-xs font-black tracking-widest uppercase hover:bg-black/40 transition-colors">
+                        Ver Demo
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/5 py-10 px-6 text-center">
+        <p class="text-gray-600 text-[10px] font-mono uppercase tracking-[0.2em]">CBTis 190 • 2026 // BIOMETRIC SYSTEMS</p>
+    </footer>
+
+    <div id="scanner-modal">
+        <div class="text-center p-6 w-full max-w-sm">
+            <div class="relative w-64 h-64 mx-auto mb-8 border-2 border-blue-500/50 rounded-3xl overflow-hidden shadow-[0_0_50px_rgba(59,130,246,0.3)]">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/20 to-transparent h-1/2 w-full animate-[bounce_2s_infinite]"></div>
+                <div class="flex items-center justify-center h-full">
+                    <i data-lucide="user" class="w-32 h-32 text-blue-500/30"></i>
+                </div>
+            </div>
+            <h3 id="scan-text" class="text-2xl font-bold mb-2">Escaneando Rostro...</h3>
+            <p id="scan-subtext" class="text-gray-400 mb-8 font-mono text-sm">Buscando en base de datos CBTis 190</p>
+            <button onclick="cerrarEscaneo()" class="text-gray-500 hover:text-white text-xs font-bold tracking-widest uppercase underline underline-offset-4">
+                Cancelar
+            </button>
+        </div>
+    </div>
+
+    <!-- Script separado (JavaScript) -->
+    <script src="script.js"></script>
+</body>
+</html>
